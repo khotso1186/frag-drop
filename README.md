@@ -7,33 +7,6 @@ translation models. It chooses which decoder layers to remove using translation-
 indexes the resulting masks by source-side fragmentation so they can be transferred across languages,
 and physically removes the selected layers before deployment.
 
-> **Status: work in progress.** This is a research-code snapshot shared early. Interfaces, defaults and
-> documentation will change, and some scripts still carry Colab-style paths (see [Notes](#notes)).
-
-## Repository layout
-
-```
-src/ladbc/training/morphdrop.py   core: mask construction, calibration, layer-dropping hooks
-scripts/
-  calibrate_premium_morphdrop.py      calibrate language-conditioned masks (one compute knob: target keep fraction)
-  calibrate_morphdrop.py              fragmentation-band masks from layer curves
-  calibrate_angular_blockdrop.py      angular-distance contiguous-block baseline (Gromov et al., ICLR 2025), per language
-  calibrate_global_angular_blockdrop.py   same baseline, one global multilingual block
-  run_multilingual_mask_sweep.py      exhaustive / sampled sweep of decoder masks for every language
-  evaluate_hf_seq2seq_zero_shot.py    zero-shot evaluation with layer-dropping policies (NLLB, M2M-100, mBART, mT5)
-  evaluate_causal_mt_zero_shot.py     zero-shot evaluation for causal LMs
-  prepare_zero_shot_*_checkpoints.py  set up raw checkpoints as policy folders
-  plot_*.py                           figures (mask transfer, fragmentation retrieval, efficiency)
-  cull_mt_baseline/                   CULL-MT-style greedy layer-selection baseline (adapted, no healing)
-  reviewer_addons/                    extra metrics: xCOMET, MetricX-24, GEMBA-MQM, larger NLLB backbones
-measure_stabilisation_depth.py    layer-curve and fragmentation analysis; writes layer_curves.tsv
-run_zero_shot_seq2seq_inference.sh   end-to-end zero-shot runner (prepare, evaluate, plot)
-```
-
-**Naming.** The internal Python package is called `ladbc` and the method appears as `morphdrop` in
-file names, flags and policy names (e.g. `morphdrop_premium`); this is the earlier name of FRAG-DROP.
-The code is released as-is, so these names are unchanged.
-
 ## Setup
 
 ```bash
