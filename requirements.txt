@@ -1,0 +1,11 @@
+torch>=2.0.0
+transformers>=4.37.0
+tokenizers>=0.15.0
+peft>=0.9.0
+datasets>=2.18.0
+sacrebleu>=2.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+sentencepiece>=0.2.0

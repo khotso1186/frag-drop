@@ -1,0 +1,5 @@
+source_lang,target_lang,lang_pair,test_file,raw_fragmentation_rate,premium_corpus,effective_fragmentation_rate,fragmentation_rate
+tzm_Tfng,eng_Latn,ind_en,/content/drive/MyDrive/ladbc/test_data/tzm_Tfng_en_parallel.tsv,1.66,0.95,2.393,1.393
+pol_Latn,eng_Latn,ind_en,/content/drive/MyDrive/ladbc/test_data/pol_Latn_en_parallel.tsv,1.466,0.95,4.393,1.393
+cat_Latn,eng_Latn,ind_en,/content/drive/MyDrive/ladbc/test_data/cat_Latn_en_parallel.tsv,1.466,0.95,6.393,1.393
+hat_Latn,eng_Latn,hat_en,/content/drive/MyDrive/ladbc/test_data/hat_Latn_en_parallel.tsv,1.495,1.115,8.667,1.667

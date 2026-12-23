@@ -1,0 +1,9 @@
+source_lang,target_lang,lang_pair,calibration_file,test_file
+sat_Olck,eng_Latn,sat_en,/content/drive/MyDrive/ladbc/calibration_data/sat_Olck_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/sat_Olck_en_parallel.tsv
+tzm_Tfng,eng_Latn,tzm_en,/content/drive/MyDrive/ladbc/calibration_data/tzm_Tfng_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/tzm_Tfng_en_parallel.tsv
+mal_Mlym,eng_Latn,mal_en,/content/drive/MyDrive/ladbc/calibration_data/mal_Mlym_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/mal_Mlym_en_parallel.tsv
+pol_Latn,eng_Latn,pol_en,/content/drive/MyDrive/ladbc/calibration_data/pol_Latn_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/pol_Latn_en_parallel.tsv
+fin_Latn,eng_Latn,fin_en,/content/drive/MyDrive/ladbc/calibration_data/fin_Latn_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/fin_Latn_en_parallel.tsv
+cat_Latn,eng_Latn,cat_en,/content/drive/MyDrive/ladbc/calibration_data/cat_Latn_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/cat_Latn_en_parallel.tsv
+hat_Latn,eng_Latn,hat_en,/content/drive/MyDrive/ladbc/calibration_data/hat_Latn_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/hat_Latn_en_parallel.tsv
+ind_Latn,eng_Latn,ind_en,/content/drive/MyDrive/ladbc/calibration_data/ind_Latn_en_parallel.tsv,/content/drive/MyDrive/ladbc/test_data/ind_Latn_en_parallel.tsv
