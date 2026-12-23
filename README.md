@@ -44,18 +44,3 @@ python scripts/run_multilingual_mask_sweep.py \
 More detail: [`ZERO_SHOT_SEQ2SEQ_README.md`](ZERO_SHOT_SEQ2SEQ_README.md),
 [`scripts/FRAGMENTATION_TRANSFER_DEFENSE_README.md`](scripts/FRAGMENTATION_TRANSFER_DEFENSE_README.md),
 [`scripts/cull_mt_baseline/README.md`](scripts/cull_mt_baseline/README.md).
-
-## Notes
-
-- Test data, model checkpoints and result files are not included. You supply parallel test files
-  (tab-separated, e.g. FLORES-200 / JW300 splits) and download checkpoints from Hugging Face.
-- Several scripts, `scripts/mask_sweep_languages.csv` and the per-folder READMEs use paths of the form
-  `/content/drive/MyDrive/ladbc/...` (the Colab layout used during development). Override them with the
-  corresponding arguments or environment variables, or edit the CSV.
-- The documents mention a fine-tuning-time variant and an `evaluate.py` pipeline from the original
-  working repository; those are not part of this release, which covers the training-free (zero-shot) path.
-- Running the sweep and evaluation requires a GPU.
-
-## Citation
-
-A citation entry will be added once the paper is public.
